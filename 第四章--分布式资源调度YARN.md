@@ -6,7 +6,7 @@
  YARN : 不同计算框架可以共享同一个HDFS集群上的数据，享受整体的资源调度   
  XXX on YARN   Yet Another Rsesource Negotiator
 
-### YARN 架构
+## YARN 架构
  YARN 架构 
 [http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
 
@@ -27,13 +27,15 @@
   为应用程序向RM申请资源（core，memory），再分配给内部task  
   需要与NM通信，启动/停止task，task运行在container里，am也是
 
-* Countainer
-  封装类CPU， Memory等资源的一个容器
-  是一个任务运行的抽象
+* Countainer  
+  封装类CPU， Memory等资源的一个容器  
+  是一个任务运行的抽象  
 
 * Client
-  提交作业
-  查询作业的运行进度
-  杀死作业
+  提交作业  
+  查询作业的运行进度  
+  杀死作业  
+
+## YARN执行流程
 
 

@@ -8,6 +8,7 @@
 
 ### YARN 架构
 ![YARN 架构](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
+[http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
 
 * ResouceManager ：RM   
    整个集群同一时间提供服务的RM只有**一个**，负责集群资源的统一调度和管理  

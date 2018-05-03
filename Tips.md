@@ -41,3 +41,5 @@ echo $JAVA_HOME
 
 永久关闭后启用:  
 [root@localhost ~]# chkconfig   iptables on
+
+* 50070 无法访问 可以尝试关闭防火墙，再去访问

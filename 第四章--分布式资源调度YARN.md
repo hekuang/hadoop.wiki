@@ -7,7 +7,7 @@
  XXX on YARN   Yet Another Rsesource Negotiator
 
 ### YARN 架构
-![YARN 架构](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
+ YARN 架构 
 [http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
 
 * ResouceManager ：RM   

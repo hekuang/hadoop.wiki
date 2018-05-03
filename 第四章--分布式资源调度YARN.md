@@ -7,10 +7,32 @@
  XXX on YARN   Yet Another Rsesource Negotiator
 
 ### YARN 架构
-* ResouceManager ：
+![YARN 架构](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
 
-ｄ
-（
+* ResouceManager ：RM   
+   整个集群同一时间提供服务的RM只有**一个**，负责集群资源的统一调度和管理  
+  监控NM， 一旦NM挂掉，该NM运行的任务需要告诉我们的AM来如何进行 处理
+  处理客户端请求：提交一个作业，杀手一个作业  
+
+* NodeManager : NM  
+  整个集群有多个，负责本身节点资源管理和利用  
+  定时向RM汇报本节点的资源使用情况  
+  接受并处理来自RM的各种命令： 启动Container
+  处理来自AM的命令
+  单个节点的资源管理
+
+* ApplicationMaster :　AM
+  每一个应用程序对已个AM：MR、Spark。复制应用程序的管理  
+  为应用程序向RM申请资源（core，memory），再分配给内部task  
+  需要与NM通信，启动/停止task，task运行在container里，am也是
+
+* Countainer
+  封装类CPU， Memory等资源的一个容器
+  是一个任务运行的抽象
+
+* Client
+  提交作业
+  查询作业的运行进度
+  杀死作业
 
 
-   

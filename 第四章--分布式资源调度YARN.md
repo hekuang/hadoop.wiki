@@ -49,7 +49,8 @@
         <value>mapreduce_shuffle</value>
     </property>
 ```
-* mapred-site.xml   etc/hadoop/mapred-site.xml
+* mapred-site.xml   etc/hadoop/mapred-site.xml  
+cp mapred-site.xml.template to mapred-site.xml  
 ```
     <property>
         <name>mapreduce.framework.name</name>

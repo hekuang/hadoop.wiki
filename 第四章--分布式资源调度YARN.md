@@ -38,4 +38,28 @@
 
 ## YARN执行流程
 
+## YARN 环境搭建
+[官网](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html)
+* 本次版本 hadoop-2.6.0-cdh5.7.0
+* yarn-site.xml      etc/hadoop/yarn-site.xml
+
+```
+    <property>
+        <name>yarn.nodemanager.aux-services</name>
+        <value>mapreduce_shuffle</value>
+    </property>
+```
+* mapred-site.xml   etc/hadoop/mapred-site.xml
+```
+    <property>
+        <name>mapreduce.framework.name</name>
+        <value>yarn</value>
+    </property>
+```
+* 启动   $ sbin/start-yarn.sh
+* 验证 ResourceManager - http://localhost:8088/
+
+
+
+
 

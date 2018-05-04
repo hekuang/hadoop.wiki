@@ -43,3 +43,6 @@ echo $JAVA_HOME
 [root@localhost ~]# chkconfig   iptables on
 
 * 50070 无法访问 可以尝试关闭防火墙，再去访问
+
+cp /usr/share/zoneinfo/Asia/Shanghai  /etc/localtime 
+

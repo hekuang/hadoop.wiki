@@ -46,3 +46,6 @@ echo $JAVA_HOME
 
 cp /usr/share/zoneinfo/Asia/Shanghai  /etc/localtime 
 
+
+* 时间同步  cp /usr/share/zoneinfo/Asia/Shanghai  /etc/localtime 
+

@@ -60,6 +60,7 @@ cp mapred-site.xml.template to mapred-site.xml
 * 启动   $ sbin/start-yarn.sh
 * 验证 ResourceManager - http://localhost:8088/
 *　提交Mr作业到YARN上运行 /home/hadoop/app/hadoop-2.6.0-cdh5.7.0/share/hadoop/mapreduce/hadoop-mapreduce-examples-2.6.0-cdh5.7.0.jar
+hadoop jar  hadoop-mapreduce-examples-2.6.0-cdh5.7.0.jar pi 2 3
 
 
 

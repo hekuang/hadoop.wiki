@@ -49,3 +49,4 @@ cp /usr/share/zoneinfo/Asia/Shanghai  /etc/localtime
 
 * 时间同步  cp /usr/share/zoneinfo/Asia/Shanghai  /etc/localtime 
 
+#### [Linux VPS 添加 SWAP 交换分区（虚拟内存）](http://codebay.cn/post/7494.html)

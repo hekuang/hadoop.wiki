@@ -1,4 +1,5 @@
-卸载jdk `apt-get remove openjdk*`
+### 卸载jdk 
+`apt-get remove openjdk*`  
 echo $JAVA_HOME
 
 1. apt install  openjdk-9-jdk-headless
@@ -44,9 +45,26 @@ echo $JAVA_HOME
 
 * 50070 无法访问 可以尝试关闭防火墙，再去访问
 
+### 禁用SELINUX
+目录： /etc/sysconfig/selinux     安全强化的liunx
+* enforcing 记录并阻止 
+* permissive 记录不阻止
+* disable  禁用  
+reboot重启后生效
+
+### 时间同步  
 cp /usr/share/zoneinfo/Asia/Shanghai  /etc/localtime 
 
+### [Linux VPS 添加 SWAP 交换分区（虚拟内存）](http://codebay.cn/post/7494.html)
 
-* 时间同步  cp /usr/share/zoneinfo/Asia/Shanghai  /etc/localtime 
-
-#### [Linux VPS 添加 SWAP 交换分区（虚拟内存）](http://codebay.cn/post/7494.html)
+### IP设置
+```
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+```
+ [ip与主机](http://ke.dajiangtai.com/index71.do)
+ip地址     主机名 域名 别名 别名的域名。（第一排ipv4 ，第二排ipv6）
+联通：保证每一台机器都有其他所有的ip对应关系
+传送到各个主机：   
+（如果报错，安装yum install -y openssh-clients） -y 代表直接确认    
+scp /etc/hosts root@mslaves:/etc  

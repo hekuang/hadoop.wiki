@@ -15,4 +15,27 @@ input     Splitting     Mapping      Shuffing       Reducing      Final result
 * Map阶段 ： Map Tasksn    数据 > map  > shuff1.
 * Reduce阶段： Reduce Tasks  
 (input) <k1, v1> -> map -> <k2, v2> -> combine -> <k2, v2> -> reduce -> <k3, v3> (output)
+### 核心概念
+* Split : 交由MapReduce作业来处理的数据块，MapReduce中最小的计算单元（HDFS：blocksize，默认与Split一一对应）
+* InputFormat
+* OutputFormat
+* Combiner
+* Partitioner
 
+![](https://github.com/hekuang/hadoop/blob/master/Snipaste_2018-05-08_10-50-27.png)
+
+### MapReduce 架构1.x
+![MapReduce 1.x 架构](https://github.com/hekuang/hadoop/blob/master/MapReduce%201.x%20%E6%9E%B6%E6%9E%84.png)
+* JobTRacker : JT
+>  作业管理者，将作业分解成一堆任务：Task（MapTask和ReduceTask）  
+> 然后分配给TaskTracker运行   
+>  作业监控，容错处理  （一定时间JT未收到TT心跳信息，TT可能挂了，TT上运行的会到其他TT上运行）
+
+* TaskTracker： TT
+> 任务的执行者，TT上执行Task
+> 与JT进行交互：执行，启动，停止作业，发送心跳信息给JT
+
+* MapTask
+> 自己开发的map任务交由给Task处理
+> 解析每条记录的数据，交给自己的map方法处理
+ 

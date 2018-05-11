@@ -48,6 +48,10 @@
         <name>yarn.nodemanager.aux-services</name>
         <value>mapreduce_shuffle</value>
     </property>
+      <property>
+        <name>yarn.log-aggregation-enable</name>
+        <value>true</value>
+    </property>
 ```
 * mapred-site.xml   etc/hadoop/mapred-site.xml  
 cp mapred-site.xml.template to mapred-site.xml  
@@ -55,6 +59,25 @@ cp mapred-site.xml.template to mapred-site.xml
     <property>
         <name>mapreduce.framework.name</name>
         <value>yarn</value>
+    </property>
+    <property>
+        <name>mapreduce.jobhistory.address</name>
+        <value>master:10020</value>
+    </property>
+
+         <property>
+        <name>mapreduce.jobhistory.webapp.address</name>
+        <value>master:19888</value>
+    </property>
+
+         <property>
+        <name>mapreduce.jobhistory.done-dir</name>
+        <value>/history/done</value>
+    </property>
+
+         <property>
+        <name>mapreduce.jobhistory.intermediate-done-dir</name>
+        <value>/history/done_intermediate</value>
     </property>
 ```
 * 启动   $ sbin/start-yarn.sh
